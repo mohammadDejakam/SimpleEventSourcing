@@ -1,0 +1,14 @@
+F:\Projects\ArchitectureClass\SimpleES\SimpleES\bin\Debug\net8.0\SimpleES.exe
+F:\Projects\ArchitectureClass\SimpleES\SimpleES\bin\Debug\net8.0\SimpleES.deps.json
+F:\Projects\ArchitectureClass\SimpleES\SimpleES\bin\Debug\net8.0\SimpleES.runtimeconfig.json
+F:\Projects\ArchitectureClass\SimpleES\SimpleES\bin\Debug\net8.0\SimpleES.dll
+F:\Projects\ArchitectureClass\SimpleES\SimpleES\bin\Debug\net8.0\SimpleES.pdb
+F:\Projects\ArchitectureClass\SimpleES\SimpleES\obj\Debug\net8.0\SimpleES.GeneratedMSBuildEditorConfig.editorconfig
+F:\Projects\ArchitectureClass\SimpleES\SimpleES\obj\Debug\net8.0\SimpleES.AssemblyInfoInputs.cache
+F:\Projects\ArchitectureClass\SimpleES\SimpleES\obj\Debug\net8.0\SimpleES.AssemblyInfo.cs
+F:\Projects\ArchitectureClass\SimpleES\SimpleES\obj\Debug\net8.0\SimpleES.csproj.CoreCompileInputs.cache
+F:\Projects\ArchitectureClass\SimpleES\SimpleES\obj\Debug\net8.0\SimpleES.dll
+F:\Projects\ArchitectureClass\SimpleES\SimpleES\obj\Debug\net8.0\refint\SimpleES.dll
+F:\Projects\ArchitectureClass\SimpleES\SimpleES\obj\Debug\net8.0\SimpleES.pdb
+F:\Projects\ArchitectureClass\SimpleES\SimpleES\obj\Debug\net8.0\SimpleES.genruntimeconfig.cache
+F:\Projects\ArchitectureClass\SimpleES\SimpleES\obj\Debug\net8.0\ref\SimpleES.dll
